@@ -13,7 +13,7 @@ Claude Code skills we use to make AI / coding-agent content for X. Free to use, 
 Copy a skill folder into your Claude Code skills directory:
 
 ```bash
-git clone https://github.com/<owner>/cortex-skills
+git clone https://github.com/0xCortexq/cortex-skills
 cp -r cortex-skills/skills/x-hooks ~/.claude/skills/
 ```
 
